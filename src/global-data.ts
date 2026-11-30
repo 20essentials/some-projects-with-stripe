@@ -268,7 +268,7 @@ export const arrayOfProjects: ItemProject[] =
     },
     {
       href: '/29',
-      nameProject: 'Payouts',
+      nameProject: 'Refund',
       realHref:
         'https://github.com/20essentials/some-projects-with-stripe/blob/main/src/app/29/refund.ts',
       srcImage:
@@ -521,5 +521,14 @@ export const arrayOfProjects: ItemProject[] =
       srcImage:
         '/assets/projects/57.avif',
       id: '57'
+    },
+    {
+      href: '/57',
+      nameProject: 'Credit Note Object',
+      realHref:
+        'https://github.com/20essentials/some-projects-with-stripe/blob/main/src/app/57/credit-notes-object.ts',
+      srcImage:
+        '/assets/projects/58.avif',
+      id: '58'
     },
   ] as const;
