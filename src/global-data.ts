@@ -531,4 +531,13 @@ export const arrayOfProjects: ItemProject[] =
         '/assets/projects/58.avif',
       id: '58'
     },
+    {
+      href: '/58',
+      nameProject: 'Customer Balance Transactions',
+      realHref:
+        'https://github.com/20essentials/some-projects-with-stripe/blob/main/src/app/58/customer-balance-transactions.ts',
+      srcImage:
+        '/assets/projects/59.avif',
+      id: '59'
+    },
   ] as const;
