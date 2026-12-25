@@ -558,4 +558,13 @@ export const arrayOfProjects: ItemProject[] =
         '/assets/projects/61.avif',
       id: '61'
     },
+    {
+      href: '/61',
+      nameProject: 'Deactivate a Feedback Option',
+      realHref:
+        'https://github.com/20essentials/some-projects-with-stripe/blob/main/src/app/61/billing-feedback-option-deactivate.ts',
+      srcImage:
+        '/assets/projects/62.avif',
+      id: '62'
+    },
   ] as const;
